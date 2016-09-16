@@ -12,3 +12,6 @@ Yes, that simple.
 
 ### Client
 ![As Client](https://github.com/korancrew/dummysock/blob/master/images/as_client.png?raw=true)
+
+### Client (Multiple Ports on same host, simpler)
+![As Client](https://github.com/korancrew/dummysock/blob/master/images/as_client2.png?raw=true)
